@@ -1,0 +1,15 @@
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\bin\Debug\net10.0\FinanceApp.Application.deps.json
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\bin\Debug\net10.0\FinanceApp.Application.dll
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\bin\Debug\net10.0\FinanceApp.Application.pdb
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\bin\Debug\net10.0\FinanceApp.Domain.dll
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\bin\Debug\net10.0\FinanceApp.Domain.pdb
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\obj\Debug\net10.0\FinanceApp.Application.csproj.AssemblyReference.cache
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\obj\Debug\net10.0\FinanceApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\obj\Debug\net10.0\FinanceApp.Application.AssemblyInfoInputs.cache
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\obj\Debug\net10.0\FinanceApp.Application.AssemblyInfo.cs
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\obj\Debug\net10.0\FinanceApp.Application.csproj.CoreCompileInputs.cache
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\obj\Debug\net10.0\FinanceA.A82E5256.Up2Date
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\obj\Debug\net10.0\FinanceApp.Application.dll
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\obj\Debug\net10.0\refint\FinanceApp.Application.dll
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\obj\Debug\net10.0\FinanceApp.Application.pdb
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Application\obj\Debug\net10.0\ref\FinanceApp.Application.dll

@@ -1,0 +1,11 @@
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Domain\bin\Debug\net10.0\FinanceApp.Domain.deps.json
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Domain\bin\Debug\net10.0\FinanceApp.Domain.dll
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Domain\bin\Debug\net10.0\FinanceApp.Domain.pdb
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Domain\obj\Debug\net10.0\FinanceApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Domain\obj\Debug\net10.0\FinanceApp.Domain.AssemblyInfoInputs.cache
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Domain\obj\Debug\net10.0\FinanceApp.Domain.AssemblyInfo.cs
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Domain\obj\Debug\net10.0\FinanceApp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Domain\obj\Debug\net10.0\FinanceApp.Domain.dll
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Domain\obj\Debug\net10.0\refint\FinanceApp.Domain.dll
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Domain\obj\Debug\net10.0\FinanceApp.Domain.pdb
+C:\Users\henry\OneDrive\Documentos\Projetos Enzo\Financial App\BackEnd\FinanceApp.Domain\obj\Debug\net10.0\ref\FinanceApp.Domain.dll
